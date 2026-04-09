@@ -1,0 +1,1 @@
+import{j as r}from"./index-CPciC9AN.js";import o from"./UserForm-BNCGBJpq.js";import"./react-CmX-GyYS.js";import"./axios-qFyJwsfU.js";import"./users-DQhpXvq7.js";const p=()=>r.jsx(o,{mode:"edit"});export{p as default};

@@ -1,0 +1,1 @@
+import{j as o}from"./index-CPciC9AN.js";import{L as r}from"./react-CmX-GyYS.js";import"./axios-qFyJwsfU.js";const a=()=>o.jsxs("section",{className:"panel-card",children:[o.jsx("h2",{children:"Page not found"}),o.jsx(r,{to:"/collector",className:"primary-btn",children:"Back to home"})]});export{a as default};

@@ -1,0 +1,1 @@
+import{a as t}from"./index-CPciC9AN.js";const a=s=>({params:s?{userId:s}:void 0}),r=async s=>(await t.get("/tests/pic/history",a(s))).data.data,n=async s=>(await t.get("/tests/mmse/history",a(s))).data.data,c=async s=>(await t.get("/tests/moca/history",a(s))).data.data;export{n as a,c as b,r as f};
